@@ -12,5 +12,5 @@ function HeroThreads() {
 }
 
 export default function Hero() {
-  return <section className="hero" aria-label="Tracy Kiprop introduction"><img className="poster" src={`${import.meta.env.BASE_URL}portfolio-poster.png`} alt="Tracy Kiprop portfolio blueprint" /><HeroThreads /><a className="hero-link hero-work" href="#projects" aria-label="View work">View projects ↘</a></section>;
+  return <section className="hero" aria-label="Tracy Kiprop introduction"><img className="poster" src={`${import.meta.env.BASE_URL}assets/portfolio-poster.png`} alt="Tracy Kiprop portfolio blueprint" /><HeroThreads /><a className="hero-link hero-work" href="#projects" aria-label="View work">View projects ↘</a></section>;
 }
